@@ -1,0 +1,1 @@
+table,th,td{border:2px solid black}table{border-collapse:collapse}.input-grid{display:grid;grid-template-columns:300px 300px;padding:5px;margin:20px;gap:15px}input{font-size:40px}button{font-size:40px;border-color:#00f}table{margin:100px 30px 30px}th,td{font-size:30px;padding:15px}tr:nth-child(odd){background-color:gray}
